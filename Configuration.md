@@ -1,5 +1,7 @@
 # Настройка устройств
 
+> Языки: **Русский** · [[English|EN-Configuration]] · [[Français|FR-Configuration]] · [[Español|ES-Configuracion]]
+
 Конфигурация задаётся при компиляции в `include/config.h`. Веб-интерфейса, Wi-Fi-настройки и хранения параметров во flash/NVS в текущей версии нет.
 
 ## Получение данных в VictronConnect

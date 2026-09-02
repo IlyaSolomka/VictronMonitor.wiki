@@ -1,5 +1,7 @@
 # Сборка и прошивка
 
+> Языки: **Русский** · [[English|EN-Build-and-flash]] · [[Français|FR-Compilation-et-flash]] · [[Español|ES-Compilacion-y-flasheo]]
+
 ## Среда PlatformIO
 
 Проект использует Arduino framework через PlatformIO. Основная среда:

@@ -1,5 +1,7 @@
 # Архитектура
 
+> Языки: **Русский** · [[English|EN-Architecture]] · [[Français|FR-Architecture]] · [[Español|ES-Arquitectura]]
+
 ## Поток данных
 
 ```text

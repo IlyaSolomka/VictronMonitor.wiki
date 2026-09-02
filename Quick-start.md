@@ -1,5 +1,7 @@
 # Быстрый старт
 
+> Языки: **Русский** · [[English|EN-Quick-start]] · [[Français|FR-Demarrage-rapide]] · [[Español|ES-Inicio-rapido]]
+
 ## Что понадобится
 
 - Waveshare ESP32-S3-Touch-LCD-4, SKU 28154, **Rev3**;

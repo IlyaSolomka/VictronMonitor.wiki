@@ -1,5 +1,7 @@
 # Аппаратная платформа
 
+> Языки: **Русский** · [[English|EN-Hardware]] · [[Français|FR-Materiel]] · [[Español|ES-Hardware]]
+
 ## Поддерживаемая плата
 
 Целевая платформа — **Waveshare ESP32-S3-Touch-LCD-4, SKU 28154, аппаратная ревизия 3**:

@@ -1,5 +1,7 @@
 # Диагностика
 
+> Языки: **Русский** · [[English|EN-Troubleshooting]] · [[Français|FR-Depannage]] · [[Español|ES-Solucion-de-problemas]]
+
 Начинайте с Serial Monitor:
 
 ```text

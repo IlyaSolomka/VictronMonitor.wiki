@@ -1,5 +1,7 @@
 # Интерфейс и статусы
 
+> Языки: **Русский** · [[English|EN-User-interface]] · [[Français|FR-Interface-utilisateur]] · [[Español|ES-Interfaz-de-usuario]]
+
 Интерфейс фиксирован под экран 480 × 480 и построен на LVGL 8.4. Все подписи в текущей версии — на английском.
 
 ## Разметка экрана

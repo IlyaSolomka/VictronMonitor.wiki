@@ -1,5 +1,7 @@
 # Безопасность и ограничения
 
+> Языки: **Русский** · [[English|EN-Security-and-limitations]] · [[Français|FR-Securite-et-limitations]] · [[Español|ES-Seguridad-y-limitaciones]]
+
 ## Bind key — секрет
 
 Instant Readout payload зашифрован индивидуальным 128-битным ключом. Тот, кто получил bind key и может принимать BLE-рекламу устройства, потенциально способен расшифровывать телеметрию.
